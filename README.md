@@ -35,6 +35,9 @@ Because Mudita Maps currently does not process standard Android `geo:` intents a
 ## Usage
 Once enabled, simply tap any Google Maps link you receive (or use Android's **Share** menu and choose **PinLeap**). Mudita Maps will open and place the pin automatically.
 
+> **Important Note (No Parallel Web Browser):**
+> PinLeap is designed for a standard Mudita Kompakt setup **without** a sideloaded web browser. If you have a web browser (such as Chrome, Firefox, or Brave) installed on your Kompakt, that browser will intercept tapped links automatically and PinLeap will not trigger.
+
 ---
 
 ## Disclaimer
