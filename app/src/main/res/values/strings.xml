@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">PinLeap</string>
+    <string name="accessibility_service_description">Automatically opens Google Maps links in Mudita Maps.</string>
+</resources>
